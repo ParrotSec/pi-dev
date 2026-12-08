@@ -1,4 +1,4 @@
-pi-dev (1.8.0-0) echo; urgency=medium
+pi-dev (1.8.0-0parrot1) echo; urgency=medium
 
   * New upstream version 1.8.0
 
